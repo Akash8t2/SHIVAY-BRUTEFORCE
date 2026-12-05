@@ -1,3 +1,4 @@
+comtypes
 colorama
 gevent
 pyfiglet
@@ -9,3 +10,4 @@ pywifi
 pyrad
 rich
 ldap3
+python-nmap
